@@ -37,6 +37,8 @@ In principe zou je dit zonder problemen kunnen gebruiken voor de meeste sites. W
 
 Omdat je met google fonts een `@import` gebruikt is dit niet altijd reliable. Het beste wat je nog altijd kan doen is de fonts downloaden en handmatig inladen.
 
+[Bron](https://business.trustedshops.com/blog/google-fonts-legal-issues)
+
 ### Font awesome en svg's
 
 Font awesome is een van de beste oplossingen om een grote bibliotheek van icons in je website te laden. Hoewel dit een grote partij is, is dit niet altijd de juiste manier om te werken. Sommige browsers laden namelijk niet de icons in van font-awesome en daarom is dit niet betrouwbaar.
