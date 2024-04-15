@@ -33,6 +33,8 @@
 
 Afbeeldingen die een error krijgen worden meestal niet geladen. In sommige gevallen krijg je wel een dummy afbeelding die de error aangeeft.
 
+Probeer altijd je website te testen en images te testen. Meestal ligt het probleem in een klein hoekje.
+
 [Bron](https://blog.imagekit.io/how-to-handle-loading-images-that-may-not-exist-on-your-website-92e6c3c6ea63)
 
 ## Custom fonts/icons test
