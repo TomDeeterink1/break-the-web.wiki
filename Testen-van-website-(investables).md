@@ -26,6 +26,8 @@
 
 
 ## Afbeeldingen test
+<img width="1249" alt="Schermafbeelding 2024-04-15 om 12 51 57" src="https://github.com/TomDeeterink1/break-the-web/assets/144009665/4404a34b-404c-4099-96c6-8946ab397278">
+<img width="881" alt="Schermafbeelding 2024-04-15 om 12 54 38" src="https://github.com/TomDeeterink1/break-the-web/assets/144009665/488e7933-1fcd-4bf7-8512-15a6c0d5ba67">
 
 ## Custom fonts/icons test
 
