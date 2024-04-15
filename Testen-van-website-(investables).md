@@ -29,6 +29,12 @@
 <img width="1249" alt="Schermafbeelding 2024-04-15 om 12 51 57" src="https://github.com/TomDeeterink1/break-the-web/assets/144009665/4404a34b-404c-4099-96c6-8946ab397278">
 <img width="881" alt="Schermafbeelding 2024-04-15 om 12 54 38" src="https://github.com/TomDeeterink1/break-the-web/assets/144009665/488e7933-1fcd-4bf7-8512-15a6c0d5ba67">
 
+### Wat gebeurd er bij een error?
+
+Afbeeldingen die een error krijgen worden meestal niet geladen. In sommige gevallen krijg je wel een dummy afbeelding die de error aangeeft.
+
+[Bron](https://blog.imagekit.io/how-to-handle-loading-images-that-may-not-exist-on-your-website-92e6c3c6ea63)
+
 ## Custom fonts/icons test
 
 ### Custom google fonts
@@ -37,12 +43,17 @@ In principe zou je dit zonder problemen kunnen gebruiken voor de meeste sites. W
 
 Omdat je met google fonts een `@import` gebruikt is dit niet altijd reliable. Het beste wat je nog altijd kan doen is de fonts downloaden en handmatig inladen.
 
+Zodra custom fonts het niet doen, heb je dus altijd nog een fallback.
+
 [Bron](https://business.trustedshops.com/blog/google-fonts-legal-issues)
 
 ### Font awesome en svg's
 
 Font awesome is een van de beste oplossingen om een grote bibliotheek van icons in je website te laden. Hoewel dit een grote partij is, is dit niet altijd de juiste manier om te werken. Sommige browsers laden namelijk niet de icons in van font-awesome en daarom is dit niet betrouwbaar.
 
+Zodra font awesome niet goed ingeladen wordt, blijven er lege ruimtes over waar die icons horen te staan. De website werkt dus wel gewoon.
+
 Wat je wel kan doen is zelf binnen je project custom svg's te gebruiken. Die worden goed ingeladen in 9/10 gevallen, en hier kan je dus meer op vertrouwen.
+
 
 [Bron](https://forum.bubble.io/t/font-awesome-icons-arent-reliable/16616)
