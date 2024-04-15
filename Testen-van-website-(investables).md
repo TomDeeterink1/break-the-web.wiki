@@ -31,3 +31,16 @@
 
 ## Custom fonts/icons test
 
+### Custom google fonts
+
+In principe zou je dit zonder problemen kunnen gebruiken voor de meeste sites. Wel is het handig om een standaard fallback te hebben die elke browser kan draaien (bijvoorbeeld arial).
+
+Omdat je met google fonts een `@import` gebruikt is dit niet altijd reliable. Het beste wat je nog altijd kan doen is de fonts downloaden en handmatig inladen.
+
+### Font awesome en svg's
+
+Font awesome is een van de beste oplossingen om een grote bibliotheek van icons in je website te laden. Hoewel dit een grote partij is, is dit niet altijd de juiste manier om te werken. Sommige browsers laden namelijk niet de icons in van font-awesome en daarom is dit niet betrouwbaar.
+
+Wat je wel kan doen is zelf binnen je project custom svg's te gebruiken. Die worden goed ingeladen in 9/10 gevallen, en hier kan je dus meer op vertrouwen.
+
+[Bron](https://forum.bubble.io/t/font-awesome-icons-arent-reliable/16616)
